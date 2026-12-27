@@ -1,0 +1,103 @@
+body {
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f4f7f6;
+    color: #222831;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+main {
+    width: 700px;
+    margin: 12px auto;
+    padding: 0 20px;
+}
+
+h2 {
+    color: #005f73;
+    margin-top: 0;
+}
+
+nav a  {
+    color: #0077b6;
+    text-decoration:none;
+    margin: 0 10px;
+    font-weight: bold;
+    
+}
+
+nav a:hover {
+    text-decoration:underline;
+}
+
+footer {
+    text-align:center;
+    padding: 20px 0;
+    background:fixed;
+    background-color: #312225;
+}
+
+#top-header {
+    background-color:#f4f7f6;
+    padding: 20px 0;
+    text-align: center;
+    border-bottom: 2px solid #005f73;
+}
+
+#contact form {
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.tagline {
+    font-size:medium;
+    color:#0077b6;
+}
+
+.card {
+    background-color: rgb(224, 252, 226);
+    border: 2px solid #005f73;
+    border-radius: 9px;
+    padding: 14px;
+    margin: 10px 0;
+}
+
+.profile-image {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 12px 0;
+}
+
+.form-group {
+    margin-bottom: 13px 0;
+    width:auto;
+}
+
+.form-group label {
+    display:block;
+    color:aquamarine;
+    font-weight:bold;
+}
+
+h1 {
+    text-align: center;
+    color: blue;
+}
+
+p {
+    text-align:center;
+    color: purple;
+}
+
+
+
+.btn-submit {
+    background-color:rgb(196, 244, 255);
+    color:#005f73;
+    border:none;
+    border-radius: 5px;
+    padding: 12px;
+}
