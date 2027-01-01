@@ -1,0 +1,26 @@
+body {
+    background-color: pink;
+    margin: 0px;
+    padding: 20px;
+}
+
+table {
+    width: 50%;
+    margin: 40px auto;
+    border-radius: 10px;
+    background-color: lab(80 20 30);
+}
+
+th {
+    background-color: #4c86af;
+    color: white;
+    padding: 40px;
+    border-radius: 20px;
+}
+
+td {
+    padding: 40px;
+    background-color: red;
+    border-radius: 20px;
+}
+
